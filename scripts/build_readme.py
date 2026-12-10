@@ -25,6 +25,7 @@ CATEGORIES = OrderedDict([
     ("learning", "🔭 Learning about the world"),
     ("places", "🏡 Places you can step into"),
     ("play", "🎮 Things to play with"),
+    ("business", "💼 Business & marketing"),
     ("other", "✨ Other"),
 ])
 SOURCES = {"explore", "community"}

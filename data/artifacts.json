@@ -95,7 +95,8 @@
     "source": "explore",
     "publisher": {
       "handle": "kev",
-      "type": "user"
+      "type": "user",
+      "x": "kevin_t_ngo"
     }
   },
   {
@@ -528,5 +529,406 @@
       "x": "ShawnWitschen"
     },
     "shared_in": "https://x.com/ShawnWitschen/status/2130783592724758975"
+  },
+  {
+    "title": "Dynamic Slides",
+    "url": "https://claude.ai/artifact/U1UwKZp5Vu6nmZAbKpvdRN",
+    "description": "Make and edit HTML slide decks.",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "peteryang",
+      "type": "user",
+      "x": "petergyang"
+    },
+    "shared_in": "https://x.com/petergyang/status/2130769744773132656"
+  },
+  {
+    "title": "3D Greeting Card",
+    "url": "https://claude.ai/artifact/25P1USEskcnN6XcnWKJUz5",
+    "description": "A 3D holiday card with your own message and photo.",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "peteryang",
+      "type": "user",
+      "x": "petergyang"
+    },
+    "shared_in": "https://x.com/petergyang/status/2130769744773132656"
+  },
+  {
+    "title": "Year in Review",
+    "url": "https://claude.ai/artifact/LJSagUv3qL4wLt3AmpwGcV",
+    "description": "A year-in-review built from your own Claude chats, visible only to you.",
+    "category": "personal-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "peteryang",
+      "type": "user",
+      "x": "petergyang"
+    },
+    "shared_in": "https://x.com/petergyang/status/2130769744773132656"
+  },
+  {
+    "title": "3D Space Pinball",
+    "url": "https://claude.ai/artifact/KyMAqZZdzvwtJX35jeVbmk",
+    "description": "A space pinball table inspired by the Windows 95 classic.",
+    "category": "play",
+    "source": "community",
+    "publisher": {
+      "handle": "peteryang",
+      "type": "user",
+      "x": "petergyang"
+    },
+    "shared_in": "https://x.com/petergyang/status/2130769744773132656"
+  },
+  {
+    "title": "Turbo Tails Kart Racer",
+    "url": "https://claude.ai/artifact/39oKBa1cwRjivTrZgoMUkw",
+    "description": "Kart racing with four tracks and power-ups.",
+    "category": "play",
+    "source": "community",
+    "publisher": {
+      "handle": "peteryang",
+      "type": "user",
+      "x": "petergyang"
+    },
+    "shared_in": "https://x.com/petergyang/status/2130769744773132656"
+  },
+  {
+    "title": "Castle Aldervane",
+    "url": "https://claude.ai/artifact/R69aWb5Gd7AAQYtvzHLf5r",
+    "description": "",
+    "category": "play",
+    "source": "community",
+    "publisher": {
+      "handle": "addy",
+      "type": "user",
+      "x": "addyosmani"
+    },
+    "shared_in": "https://x.com/addyosmani/status/2130925260404842690"
+  },
+  {
+    "title": "Feed Me, Hooman!",
+    "url": "https://claude.ai/artifact/QXrvAqCG3FtwgeaMYfntwX",
+    "description": "",
+    "category": "play",
+    "source": "community",
+    "publisher": {
+      "handle": "addy",
+      "type": "user",
+      "x": "addyosmani"
+    },
+    "shared_in": "https://x.com/addyosmani/status/2130925260404842690"
+  },
+  {
+    "title": "Grade lab",
+    "url": "https://claude.ai/artifact/TLMZj8BFQSGTfj5z1zcVUa",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "addy",
+      "type": "user",
+      "x": "addyosmani"
+    },
+    "shared_in": "https://x.com/addyosmani/status/2130925260404842690"
+  },
+  {
+    "title": "Darkroom photo editor",
+    "url": "https://claude.ai/artifact/5Lfpc6LTuw97KHUFWTQfYF",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "addy",
+      "type": "user",
+      "x": "addyosmani"
+    },
+    "shared_in": "https://x.com/addyosmani/status/2130925260404842690"
+  },
+  {
+    "title": "Pelican: A Ride Through the City",
+    "url": "https://claude.ai/artifact/8GeDVcUFsW3B7tK6Lj5yVT",
+    "description": "",
+    "category": "play",
+    "source": "community",
+    "publisher": {
+      "handle": "addy",
+      "type": "user",
+      "x": "addyosmani"
+    },
+    "shared_in": "https://x.com/addyosmani/status/2130925260404842690"
+  },
+  {
+    "title": "Trick or Clawd",
+    "url": "https://claude.ai/artifact/RpCLGByNK6NWVomfs2YWDu",
+    "description": "",
+    "category": "play",
+    "source": "community",
+    "publisher": {
+      "handle": "addy",
+      "type": "user",
+      "x": "addyosmani"
+    },
+    "shared_in": "https://x.com/addyosmani/status/2130925260404842690"
+  },
+  {
+    "title": "Les dernières actus de Korben",
+    "url": "https://claude.ai/artifact/5hGjSghae5DgbHCVFZf8oJ",
+    "description": "Latest posts from the korben.info tech blog (French).",
+    "category": "other",
+    "source": "community",
+    "publisher": {
+      "handle": "korben",
+      "type": "user",
+      "x": "korben"
+    },
+    "shared_in": "https://korben.info/en/claude-explore-grab-your-username-fast.html"
+  },
+  {
+    "title": "Google Ads Audit",
+    "url": "https://claude.ai/artifact/UhTQFooe5MSHABJzZfWSTj",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "Google Ads Change History Timeline",
+    "url": "https://claude.ai/artifact/MejeYJVEQBb7gcihYX2ziT",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "PMax Channel Split",
+    "url": "https://claude.ai/artifact/VHChNb98zmvwezd8AHi45F",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "GA4 Customer Journey Flow",
+    "url": "https://claude.ai/artifact/MVXG54evgamkMWswmaKE2u",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "Google Ads Schedule Heatmap",
+    "url": "https://claude.ai/artifact/U2FybjdEgnjcVmt7xRRQz6",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "Meta Ads Audit",
+    "url": "https://claude.ai/artifact/XnqLE2oJnsHvAoK8TWSxRK",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "Google Analytics 4 Audit",
+    "url": "https://claude.ai/artifact/Y2ddwE1CbZG4uVxSoxdGuJ",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "Cross-channel ad dashboard",
+    "url": "https://claude.ai/artifact/MLo7QnBGHoefNkit4vunLo",
+    "description": "Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data.",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "markifact",
+      "type": "user"
+    },
+    "shared_in": "https://www.markifact.com/blog/claude-artifacts-for-marketing"
+  },
+  {
+    "title": "Painted Ladies Mixer",
+    "url": "https://claude.ai/artifact/N8H47qsWpy3sJGkCNGxchJ",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "stella",
+      "type": "user",
+      "x": "stellakaval"
+    },
+    "shared_in": "https://x.com/stellakaval/status/2130751242439979183"
+  },
+  {
+    "title": "Triple Click: One More Thing Shelf",
+    "url": "https://claude.ai/artifact/ALYwEw15CaJPyc8pRCynEi",
+    "description": "Tracker for the Triple Click podcast's recommendations.",
+    "category": "personal-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "mikeyk",
+      "type": "anthropic",
+      "x": "mikeyk"
+    },
+    "shared_in": "https://x.com/mikeyk/status/2130742276846649370"
+  },
+  {
+    "title": "Artifacts Retro",
+    "url": "https://claude.ai/artifact/Jj3kvgPzpEk6aXMP9b8F4u",
+    "description": "",
+    "category": "team-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "mikeyk",
+      "type": "anthropic",
+      "x": "mikeyk"
+    },
+    "shared_in": "https://x.com/mikeyk/status/2130742276846649370"
+  },
+  {
+    "title": "Dig Straight Down",
+    "url": "https://claude.ai/artifact/GaoBkKdoBXRSQvxsNjRpU6",
+    "description": "Shows what's on the exact opposite side of the world from any spot.",
+    "category": "learning",
+    "source": "community",
+    "publisher": {
+      "handle": "mikeyk",
+      "type": "anthropic",
+      "x": "mikeyk"
+    },
+    "shared_in": "https://x.com/mikeyk/status/2130742276846649370"
+  },
+  {
+    "title": "Team Zine (mikeyk)",
+    "url": "https://claude.ai/artifact/W2SN2vp1rPdZ1xoAG4L5aN",
+    "description": "",
+    "category": "team-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "mikeyk",
+      "type": "anthropic",
+      "x": "mikeyk"
+    },
+    "shared_in": "https://x.com/mikeyk/status/2130742276846649370"
+  },
+  {
+    "title": "fable",
+    "url": "https://claude.ai/artifact/9F3gHe6cvcz1wE5wbJAD53",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
+  },
+  {
+    "title": "kind",
+    "url": "https://claude.ai/artifact/4dphxR9NS8sxCg6EtEJioH",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
+  },
+  {
+    "title": "still",
+    "url": "https://claude.ai/artifact/JHCbaW51np85r5r4ArFpLv",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
+  },
+  {
+    "title": "borrowed light",
+    "url": "https://claude.ai/artifact/HZYBfJHPw5KAQ7WvQsf1UR",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
+  },
+  {
+    "title": "slow light",
+    "url": "https://claude.ai/artifact/2may4qCGV2bkDf2SuMhQHY",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
+  },
+  {
+    "title": "what do you love?",
+    "url": "https://claude.ai/artifact/URiA8PbpUWDbJpzpf3dXZV",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
+  },
+  {
+    "title": "dew lover",
+    "url": "https://claude.ai/artifact/CqPdwKbjQKhkygkatyaTQc",
+    "description": "",
+    "category": "creative-tools",
+    "source": "community",
+    "publisher": {
+      "handle": "kev",
+      "type": "user",
+      "x": "kevin_t_ngo"
+    }
   }
 ]

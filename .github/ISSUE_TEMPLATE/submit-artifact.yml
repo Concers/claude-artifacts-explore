@@ -40,7 +40,7 @@ body:
     id: category
     attributes:
       label: Category
-      options: [team-tools, creative-tools, personal-tools, learning, places, play, other]
+      options: [team-tools, creative-tools, personal-tools, learning, places, play, business, other]
     validations:
       required: true
   - type: checkboxes

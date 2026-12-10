@@ -38,9 +38,9 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## 📋 The list
 
 <!-- LIST:START -->
-**48 artifacts** from **17 creators**: 47 listed on Claude Explore, 1 shared by the community.
+**80 artifacts** from **23 creators**: 47 listed on Claude Explore, 33 shared by the community.
 
-[⭐ Featured](#-featured) · [🤝 Team tools](#-team-tools) · [🎨 Creative tools](#-creative-tools) · [🧰 Personal tools](#-personal-tools) · [🔭 Learning about the world](#-learning-about-the-world) · [🏡 Places you can step into](#-places-you-can-step-into) · [🎮 Things to play with](#-things-to-play-with) · [✨ Other](#-other) · [👥 Creators](#-creators)
+[⭐ Featured](#-featured) · [🤝 Team tools](#-team-tools) · [🎨 Creative tools](#-creative-tools) · [🧰 Personal tools](#-personal-tools) · [🔭 Learning about the world](#-learning-about-the-world) · [🏡 Places you can step into](#-places-you-can-step-into) · [🎮 Things to play with](#-things-to-play-with) · [💼 Business & marketing](#-business--marketing) · [✨ Other](#-other) · [👥 Creators](#-creators)
 
 
 ### ⭐ Featured
@@ -61,12 +61,14 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Hackathon HQ](https://claude.ai/artifact/SNCnu92Jujz7ihZxxXqBiR) | Project submission, demos and voting in one place :) | [@nathaniel](https://claude.ai/u/nathaniel) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Holiday Party Invite & RSVP](https://claude.ai/artifact/NKi2K8pC3KiP8tYFwA97H1) | An interactive RSVP invite for your next big event | [@sean](https://claude.ai/u/sean) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Icebreaker Gumball Machine](https://claude.ai/artifact/VZyME3LvtK7AGzHAQ4DW8Y) | Turn the knob to see how well you know your teammates with this icebreaker gumball machine! | [@hareem](https://claude.ai/u/hareem) · Anthropic | [Explore](https://claude.ai/explore) |
-| [Kudos Garden](https://claude.ai/artifact/FcCuRn2WfASyx1AkWKwETr) | A shared garden where every thank-you grows a flower in a teammate's plot. | [@kev](https://claude.ai/u/kev) | [Explore](https://claude.ai/explore) |
+| [Kudos Garden](https://claude.ai/artifact/FcCuRn2WfASyx1AkWKwETr) | A shared garden where every thank-you grows a flower in a teammate's plot. | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | [Explore](https://claude.ai/explore) |
 | [New hire guide](https://claude.ai/artifact/A4FarqA7u6ibQ9N5vnaHuh) | An illustrated trail map for a new hire's first 90 days: check off goals, people to meet and tools to learn. | [@tammy](https://claude.ai/u/tammy) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Office Designer & Seating Planner](https://claude.ai/artifact/RqiyFGf1noNDMCHWHtVk72) | Do you work in an office? Is it cute yet? Do people sometimes need to switch desks? Use this planner to solve all your problems! | [@felix](https://claude.ai/u/felix) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Team Standup](https://claude.ai/artifact/2Wfex1FG7KvE2h7JCjE2Jj) | A fun interactive standup artifact for your team to share updates, status, and blockers | [@sean](https://claude.ai/u/sean) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Team Zine](https://claude.ai/artifact/JPS63oh1RFZrzMaZc2eCGz) | A digital magazine with embedded prototypes, charts, and sign-up form | [@sean](https://claude.ai/u/sean) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Win Jar](https://claude.ai/artifact/BRAHnSCoAC2sS2oPL8JzrB) | A place for you and your team to celebrate your wins! | [@hareem](https://claude.ai/u/hareem) · Anthropic | [Explore](https://claude.ai/explore) |
+| [Artifacts Retro](https://claude.ai/artifact/Jj3kvgPzpEk6aXMP9b8F4u) | — | [@mikeyk](https://claude.ai/u/mikeyk) · Anthropic · [𝕏](https://x.com/mikeyk) | [Community](https://x.com/mikeyk/status/2130742276846649370) |
+| [Team Zine (mikeyk)](https://claude.ai/artifact/W2SN2vp1rPdZ1xoAG4L5aN) | — | [@mikeyk](https://claude.ai/u/mikeyk) · Anthropic · [𝕏](https://x.com/mikeyk) | [Community](https://x.com/mikeyk/status/2130742276846649370) |
 
 ### 🎨 Creative tools
 
@@ -79,6 +81,18 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Icons in motion](https://claude.ai/artifact/CVD9agxsE43Mu57qtgSrb2) | Every Lucide icon, brought to life, as plain SVG you can copy, recolor and drop into your project. | [@tammy](https://claude.ai/u/tammy) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Letterhand](https://claude.ai/artifact/K4jktGhp2cuAzxqx9dBBnR) | Create a font with your own handwriting to use every day or share with friends. | [@tammy](https://claude.ai/u/tammy) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Noise Lab](https://claude.ai/artifact/7d2vF74H3Hu16kgBFdMyhG) | Make gradients, halftones and dust textures from dots, with cloudy or gritty variation. | [@tammy](https://claude.ai/u/tammy) · Anthropic | [Explore](https://claude.ai/explore) |
+| [3D Greeting Card](https://claude.ai/artifact/25P1USEskcnN6XcnWKJUz5) | A 3D holiday card with your own message and photo. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
+| [borrowed light](https://claude.ai/artifact/HZYBfJHPw5KAQ7WvQsf1UR) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
+| [Darkroom photo editor](https://claude.ai/artifact/5Lfpc6LTuw97KHUFWTQfYF) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
+| [dew lover](https://claude.ai/artifact/CqPdwKbjQKhkygkatyaTQc) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
+| [Dynamic Slides](https://claude.ai/artifact/U1UwKZp5Vu6nmZAbKpvdRN) | Make and edit HTML slide decks. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
+| [fable](https://claude.ai/artifact/9F3gHe6cvcz1wE5wbJAD53) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
+| [Grade lab](https://claude.ai/artifact/TLMZj8BFQSGTfj5z1zcVUa) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
+| [kind](https://claude.ai/artifact/4dphxR9NS8sxCg6EtEJioH) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
+| [Painted Ladies Mixer](https://claude.ai/artifact/N8H47qsWpy3sJGkCNGxchJ) | — | [@stella](https://claude.ai/u/stella) · [𝕏](https://x.com/stellakaval) | [Community](https://x.com/stellakaval/status/2130751242439979183) |
+| [slow light](https://claude.ai/artifact/2may4qCGV2bkDf2SuMhQHY) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
+| [still](https://claude.ai/artifact/JHCbaW51np85r5r4ArFpLv) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
+| [what do you love?](https://claude.ai/artifact/URiA8PbpUWDbJpzpf3dXZV) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
 
 ### 🧰 Personal tools
 
@@ -91,6 +105,8 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Sportifacts 3D](https://claude.ai/artifact/BM3vaynEaknjUER9mNdLkN) | Explore an ideal tennis serve, golf swing, baseball pitch, or jump shot in 3D. | [@dickson](https://claude.ai/u/dickson) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Trajectory Lab](https://claude.ai/artifact/5P4NvsDiwWaoUaTGWUvSpH) | Lumbar pedicle screw trainer (L1–L5) on real CT anatomy | [@zaid](https://claude.ai/u/zaid) | [Explore](https://claude.ai/explore) |
 | [Universal File Converter](https://claude.ai/artifact/VYTNG7sxfM26e9qhHxCCxF) | Convert files between 350 formats in your browser. Nothing is uploaded. | [@boris](https://claude.ai/u/boris) · Anthropic | [Explore](https://claude.ai/explore) |
+| [Triple Click: One More Thing Shelf](https://claude.ai/artifact/ALYwEw15CaJPyc8pRCynEi) | Tracker for the Triple Click podcast's recommendations. | [@mikeyk](https://claude.ai/u/mikeyk) · Anthropic · [𝕏](https://x.com/mikeyk) | [Community](https://x.com/mikeyk/status/2130742276846649370) |
+| [Year in Review](https://claude.ai/artifact/LJSagUv3qL4wLt3AmpwGcV) | A year-in-review built from your own Claude chats, visible only to you. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
 
 ### 🔭 Learning about the world
 
@@ -99,6 +115,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Deep Time - geological simulator](https://claude.ai/artifact/SpmmXzh6hLTm9xt6kUgeeh) | Create and simulate your own geological events over millions of years | [@bye](https://claude.ai/u/bye) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Kerr Black Hole](https://claude.ai/artifact/TB7hdJp5NKHBG3hfWLGetB) | A spinning black hole ray-traced live in one HTML file: orbit it, or let go and fall through the horizon. | [@martin](https://claude.ai/u/martin) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Living Cutaways - Famous cross sections](https://claude.ai/artifact/5RZXVxgjK2FK4gPWy7R3FH) | Animated and interactive cross sections of famous buildings, vehicles, and machinery. | [@bye](https://claude.ai/u/bye) · Anthropic | [Explore](https://claude.ai/explore) |
+| [Dig Straight Down](https://claude.ai/artifact/GaoBkKdoBXRSQvxsNjRpU6) | Shows what's on the exact opposite side of the world from any spot. | [@mikeyk](https://claude.ai/u/mikeyk) · Anthropic · [𝕏](https://x.com/mikeyk) | [Community](https://x.com/mikeyk/status/2130742276846649370) |
 
 ### 🏡 Places you can step into
 
@@ -124,11 +141,31 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Six Apps, One Cube](https://claude.ai/artifact/287yYEVG3FekMqofmJkUki) | HTML-in-Canvas showcase: a Rubik's-style cube whose six faces are working web apps. | [@felix](https://claude.ai/u/felix) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Sticker Pack](https://claude.ai/artifact/1xVGyvoE7LC9N3m1VGaUF4) | Sticker sheet that peels like the real thing + sfx! Duplicate and add your own images :) | [@cindy](https://claude.ai/u/cindy) | [Explore](https://claude.ai/explore) |
 | [Swarm](https://claude.ai/artifact/NfKoLhxvZ9AcX32i9CBvHU) | HTML-in-Canvas showcase: a live web page that breaks into a swarm and settles again. | [@felix](https://claude.ai/u/felix) · Anthropic | [Explore](https://claude.ai/explore) |
+| [3D Space Pinball](https://claude.ai/artifact/KyMAqZZdzvwtJX35jeVbmk) | A space pinball table inspired by the Windows 95 classic. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
+| [Castle Aldervane](https://claude.ai/artifact/R69aWb5Gd7AAQYtvzHLf5r) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
+| [Feed Me, Hooman!](https://claude.ai/artifact/QXrvAqCG3FtwgeaMYfntwX) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
+| [Pelican: A Ride Through the City](https://claude.ai/artifact/8GeDVcUFsW3B7tK6Lj5yVT) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
+| [Trick or Clawd](https://claude.ai/artifact/RpCLGByNK6NWVomfs2YWDu) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
+| [Turbo Tails Kart Racer](https://claude.ai/artifact/39oKBa1cwRjivTrZgoMUkw) | Kart racing with four tracks and power-ups. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
+
+### 💼 Business & marketing
+
+| Artifact | Description | Publisher | Source |
+|---|---|---|---|
+| [Cross-channel ad dashboard](https://claude.ai/artifact/MLo7QnBGHoefNkit4vunLo) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [GA4 Customer Journey Flow](https://claude.ai/artifact/MVXG54evgamkMWswmaKE2u) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [Google Ads Audit](https://claude.ai/artifact/UhTQFooe5MSHABJzZfWSTj) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [Google Ads Change History Timeline](https://claude.ai/artifact/MejeYJVEQBb7gcihYX2ziT) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [Google Ads Schedule Heatmap](https://claude.ai/artifact/U2FybjdEgnjcVmt7xRRQz6) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [Google Analytics 4 Audit](https://claude.ai/artifact/Y2ddwE1CbZG4uVxSoxdGuJ) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [Meta Ads Audit](https://claude.ai/artifact/XnqLE2oJnsHvAoK8TWSxRK) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [PMax Channel Split](https://claude.ai/artifact/VHChNb98zmvwezd8AHi45F) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 
 ### ✨ Other
 
 | Artifact | Description | Publisher | Source |
 |---|---|---|---|
+| [Les dernières actus de Korben](https://claude.ai/artifact/5hGjSghae5DgbHCVFZf8oJ) | Latest posts from the korben.info tech blog (French). | [@korben](https://claude.ai/u/korben) · [𝕏](https://x.com/korben) | [Community](https://korben.info/en/claude-explore-grab-your-username-fast.html) |
 | [Paper Crane](https://claude.ai/artifact/LFpDv6knDYutEPLsqvay9F) | — | [@shawnwitschen](https://claude.ai/u/shawnwitschen) · [𝕏](https://x.com/ShawnWitschen) | [Community](https://x.com/ShawnWitschen/status/2130783592724758975) |
 
 ### 👥 Creators
@@ -136,8 +173,13 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | Creator | Profile | Artifacts |
 |---|---|---|
 | @felix (Anthropic) | [claude.ai/u/felix](https://claude.ai/u/felix) | 15 |
+| @kev (User) | [claude.ai/u/kev](https://claude.ai/u/kev) | 8 |
+| @markifact (User) | [claude.ai/u/markifact](https://claude.ai/u/markifact) | 8 |
 | @tammy (Anthropic) | [claude.ai/u/tammy](https://claude.ai/u/tammy) | 8 |
+| @addy (User) | [claude.ai/u/addy](https://claude.ai/u/addy) | 6 |
+| @peteryang (User) | [claude.ai/u/peteryang](https://claude.ai/u/peteryang) | 5 |
 | @bye (Anthropic) | [claude.ai/u/bye](https://claude.ai/u/bye) | 4 |
+| @mikeyk (Anthropic) | [claude.ai/u/mikeyk](https://claude.ai/u/mikeyk) | 4 |
 | @martin (Anthropic) | [claude.ai/u/martin](https://claude.ai/u/martin) | 3 |
 | @sean (Anthropic) | [claude.ai/u/sean](https://claude.ai/u/sean) | 3 |
 | @chris (Anthropic) | [claude.ai/u/chris](https://claude.ai/u/chris) | 2 |
@@ -147,10 +189,11 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | @boris (Anthropic) | [claude.ai/u/boris](https://claude.ai/u/boris) | 1 |
 | @cindy (User) | [claude.ai/u/cindy](https://claude.ai/u/cindy) | 1 |
 | @dickson (Anthropic) | [claude.ai/u/dickson](https://claude.ai/u/dickson) | 1 |
-| @kev (User) | [claude.ai/u/kev](https://claude.ai/u/kev) | 1 |
 | @kieran (User) | [claude.ai/u/kieran](https://claude.ai/u/kieran) | 1 |
+| @korben (User) | [claude.ai/u/korben](https://claude.ai/u/korben) | 1 |
 | @nathaniel (Anthropic) | [claude.ai/u/nathaniel](https://claude.ai/u/nathaniel) | 1 |
 | @shawnwitschen (User) | [claude.ai/u/shawnwitschen](https://claude.ai/u/shawnwitschen) | 1 |
+| @stella (User) | [claude.ai/u/stella](https://claude.ai/u/stella) | 1 |
 | @zaid (User) | [claude.ai/u/zaid](https://claude.ai/u/zaid) | 1 |
 <!-- LIST:END -->
 
