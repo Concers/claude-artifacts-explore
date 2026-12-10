@@ -38,7 +38,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## 📋 The list
 
 <!-- LIST:START -->
-**80 artifacts** from **23 creators**: 47 listed on Claude Explore, 33 shared by the community.
+**81 artifacts** from **24 creators**: 47 listed on Claude Explore, 34 shared by the community.
 
 [⭐ Featured](#-featured) · [🤝 Team tools](#-team-tools) · [🎨 Creative tools](#-creative-tools) · [🧰 Personal tools](#-personal-tools) · [🔭 Learning about the world](#-learning-about-the-world) · [🏡 Places you can step into](#-places-you-can-step-into) · [🎮 Things to play with](#-things-to-play-with) · [💼 Business & marketing](#-business--marketing) · [✨ Other](#-other) · [👥 Creators](#-creators)
 
@@ -116,6 +116,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Kerr Black Hole](https://claude.ai/artifact/TB7hdJp5NKHBG3hfWLGetB) | A spinning black hole ray-traced live in one HTML file: orbit it, or let go and fall through the horizon. | [@martin](https://claude.ai/u/martin) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Living Cutaways - Famous cross sections](https://claude.ai/artifact/5RZXVxgjK2FK4gPWy7R3FH) | Animated and interactive cross sections of famous buildings, vehicles, and machinery. | [@bye](https://claude.ai/u/bye) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Dig Straight Down](https://claude.ai/artifact/GaoBkKdoBXRSQvxsNjRpU6) | Shows what's on the exact opposite side of the world from any spot. | [@mikeyk](https://claude.ai/u/mikeyk) · Anthropic · [𝕏](https://x.com/mikeyk) | [Community](https://x.com/mikeyk/status/2130742276846649370) |
+| [Human in the loop architecture](https://claude.ai/artifact/9v9K5mUb5Bxu8Czxrh4RCj) | — | [@joyboy](https://claude.ai/u/joyboy) | Community |
 
 ### 🏡 Places you can step into
 
@@ -189,6 +190,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | @boris (Anthropic) | [claude.ai/u/boris](https://claude.ai/u/boris) | 1 |
 | @cindy (User) | [claude.ai/u/cindy](https://claude.ai/u/cindy) | 1 |
 | @dickson (Anthropic) | [claude.ai/u/dickson](https://claude.ai/u/dickson) | 1 |
+| @joyboy (User) | [claude.ai/u/joyboy](https://claude.ai/u/joyboy) | 1 |
 | @kieran (User) | [claude.ai/u/kieran](https://claude.ai/u/kieran) | 1 |
 | @korben (User) | [claude.ai/u/korben](https://claude.ai/u/korben) | 1 |
 | @nathaniel (Anthropic) | [claude.ai/u/nathaniel](https://claude.ai/u/nathaniel) | 1 |

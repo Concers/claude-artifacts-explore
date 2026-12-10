@@ -930,5 +930,16 @@
       "type": "user",
       "x": "kevin_t_ngo"
     }
+  },
+  {
+    "title": "Human in the loop architecture",
+    "url": "https://claude.ai/artifact/9v9K5mUb5Bxu8Czxrh4RCj",
+    "description": "",
+    "category": "learning",
+    "source": "community",
+    "publisher": {
+      "handle": "joyboy",
+      "type": "user"
+    }
   }
 ]
