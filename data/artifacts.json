@@ -1,0 +1,532 @@
+[
+  {
+    "title": "Signable E-Card",
+    "url": "https://claude.ai/artifact/LtfjLCCNdyZCXapJaUf131",
+    "description": "Someone's birthday? May I suggest a signable e-card that looks and feels like a hand-crafted paper card?",
+    "category": "featured",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Ambient Town",
+    "url": "https://claude.ai/artifact/G72q4vHw3qtsZrfwrSX1Vb",
+    "description": "",
+    "category": "featured",
+    "source": "explore",
+    "publisher": {
+      "handle": "kieran",
+      "type": "user"
+    }
+  },
+  {
+    "title": "Exploded View",
+    "url": "https://claude.ai/artifact/CBxLSFEFnojedyQW5L458v",
+    "description": "A showcase for what can be done with HTML-in-Canvas features and Claude: a mountain tour planner whose layers of live HTML come apart in 3D.",
+    "category": "featured",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Tunnel Tops Sunset",
+    "url": "https://claude.ai/artifact/KvzQFpFf8HCoz9WxQUuA6L",
+    "description": "",
+    "category": "featured",
+    "source": "explore",
+    "publisher": {
+      "handle": "martin",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "The Battle of Trafalgar",
+    "url": "https://claude.ai/artifact/71ZmZ1wL6Lr27H72dsuVKR",
+    "description": "",
+    "category": "featured",
+    "source": "explore",
+    "publisher": {
+      "handle": "chris",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Sheet City",
+    "url": "https://claude.ai/artifact/VZ6Un8f7RzJArq7wqMrE72",
+    "description": "A showcase for what can be done with HTML-in-Canvas features and Claude: a real spreadsheet whose numbers rise into a city of towers.",
+    "category": "featured",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Team Zine",
+    "url": "https://claude.ai/artifact/JPS63oh1RFZrzMaZc2eCGz",
+    "description": "A digital magazine with embedded prototypes, charts, and sign-up form",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "sean",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Team Standup",
+    "url": "https://claude.ai/artifact/2Wfex1FG7KvE2h7JCjE2Jj",
+    "description": "A fun interactive standup artifact for your team to share updates, status, and blockers",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "sean",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Kudos Garden",
+    "url": "https://claude.ai/artifact/FcCuRn2WfASyx1AkWKwETr",
+    "description": "A shared garden where every thank-you grows a flower in a teammate's plot.",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "kev",
+      "type": "user"
+    }
+  },
+  {
+    "title": "Holiday Party Invite & RSVP",
+    "url": "https://claude.ai/artifact/NKi2K8pC3KiP8tYFwA97H1",
+    "description": "An interactive RSVP invite for your next big event",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "sean",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Hackathon HQ",
+    "url": "https://claude.ai/artifact/SNCnu92Jujz7ihZxxXqBiR",
+    "description": "Project submission, demos and voting in one place :)",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "nathaniel",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Icebreaker Gumball Machine",
+    "url": "https://claude.ai/artifact/VZyME3LvtK7AGzHAQ4DW8Y",
+    "description": "Turn the knob to see how well you know your teammates with this icebreaker gumball machine!",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "hareem",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Office Designer & Seating Planner",
+    "url": "https://claude.ai/artifact/RqiyFGf1noNDMCHWHtVk72",
+    "description": "Do you work in an office? Is it cute yet? Do people sometimes need to switch desks? Use this planner to solve all your problems!",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "New hire guide",
+    "url": "https://claude.ai/artifact/A4FarqA7u6ibQ9N5vnaHuh",
+    "description": "An illustrated trail map for a new hire's first 90 days: check off goals, people to meet and tools to learn.",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Win Jar",
+    "url": "https://claude.ai/artifact/BRAHnSCoAC2sS2oPL8JzrB",
+    "description": "A place for you and your team to celebrate your wins!",
+    "category": "team-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "hareem",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Noise Lab",
+    "url": "https://claude.ai/artifact/7d2vF74H3Hu16kgBFdMyhG",
+    "description": "Make gradients, halftones and dust textures from dots, with cloudy or gritty variation.",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Brightloom - Professional photo editor",
+    "url": "https://claude.ai/artifact/MkVZoHjemZLwgbxxFWZHzQ",
+    "description": "A desktop and mobile photo editor supporting all image formats including RAW, with custom presets and film effects",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "bye",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Letterhand",
+    "url": "https://claude.ai/artifact/K4jktGhp2cuAzxqx9dBBnR",
+    "description": "Create a font with your own handwriting to use every day or share with friends.",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Good Company Color Palettes",
+    "url": "https://claude.ai/artifact/XvefJcdVN3vJnA2CwpZqgW",
+    "description": "Automatically find good color palettes matching an input color, photo, or (thanks to Claude) idea.",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Icons in motion",
+    "url": "https://claude.ai/artifact/CVD9agxsE43Mu57qtgSrb2",
+    "description": "Every Lucide icon, brought to life, as plain SVG you can copy, recolor and drop into your project.",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Glass text editor",
+    "url": "https://claude.ai/artifact/7F7df9ykZ1u6AhAauxNnTD",
+    "description": "A playful 3D sketchpad for drawing in liquid glass while jellyfish drift by.",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Draw Anything",
+    "url": "https://claude.ai/artifact/Jrv4nScN3sjbrJCdT95bSy",
+    "description": "Learn to draw with Claude as your guide, starting from your own photos, and keep a sketchbook of finished drawings.",
+    "category": "creative-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "josefina",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Garden Planner",
+    "url": "https://claude.ai/artifact/9KALhm328samky5h1d7ux7",
+    "description": "Plan a vegetable, herb and flower garden: find your zone by ZIP code, get planting dates, a bed drawn to scale and a care guide.",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "josefina",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Leather Pattern Bench",
+    "url": "https://claude.ai/artifact/FcPsqV5zVxDwn2P3Ce1tt9",
+    "description": "Design a leather pattern on a cutting mat, watch it sew up in 3D, and get ready-to-print true-scale patterns!",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "ay",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Fogline - Bay Area Cycle Planner",
+    "url": "https://claude.ai/artifact/QTNptEkt2RJK7qngF45bcp",
+    "description": "Plan awesome rides based on bridges/ferries/elevation/distance etc!",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "martin",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Sportifacts 3D",
+    "url": "https://claude.ai/artifact/BM3vaynEaknjUER9mNdLkN",
+    "description": "Explore an ideal tennis serve, golf swing, baseball pitch, or jump shot in 3D.",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "dickson",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Trajectory Lab",
+    "url": "https://claude.ai/artifact/5P4NvsDiwWaoUaTGWUvSpH",
+    "description": "Lumbar pedicle screw trainer (L1–L5) on real CT anatomy",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "zaid",
+      "type": "user"
+    }
+  },
+  {
+    "title": "Universal File Converter",
+    "url": "https://claude.ai/artifact/VYTNG7sxfM26e9qhHxCCxF",
+    "description": "Convert files between 350 formats in your browser. Nothing is uploaded.",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "boris",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "My family tree",
+    "url": "https://claude.ai/artifact/TvvLkt8FKxcMDBV2Xw7yRM",
+    "description": "A living family tree you can explore in 3D or flat view, with photos and bios.",
+    "category": "personal-tools",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Deep Time - geological simulator",
+    "url": "https://claude.ai/artifact/SpmmXzh6hLTm9xt6kUgeeh",
+    "description": "Create and simulate your own geological events over millions of years",
+    "category": "learning",
+    "source": "explore",
+    "publisher": {
+      "handle": "bye",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Living Cutaways - Famous cross sections",
+    "url": "https://claude.ai/artifact/5RZXVxgjK2FK4gPWy7R3FH",
+    "description": "Animated and interactive cross sections of famous buildings, vehicles, and machinery.",
+    "category": "learning",
+    "source": "explore",
+    "publisher": {
+      "handle": "bye",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Kerr Black Hole",
+    "url": "https://claude.ai/artifact/TB7hdJp5NKHBG3hfWLGetB",
+    "description": "A spinning black hole ray-traced live in one HTML file: orbit it, or let go and fall through the horizon.",
+    "category": "learning",
+    "source": "explore",
+    "publisher": {
+      "handle": "martin",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "San Francisco Cable Cars in 3D",
+    "url": "https://claude.ai/artifact/EK419Htg3LQpG5iAgeusoR",
+    "description": "",
+    "category": "places",
+    "source": "explore",
+    "publisher": {
+      "handle": "chris",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "The Grand Markup",
+    "url": "https://claude.ai/artifact/WgPzNowvy1DGy3jeXhzNMD",
+    "description": "An HTML-in-Canvas demo showcasing how you can make a fun 3D hotel with HTML elements",
+    "category": "places",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Koi Pond in the Rain",
+    "url": "https://claude.ai/artifact/59URTeykCLz2iKzs26uR2L",
+    "description": "A rainy koi pond seen from above. Tap the water to send ripples and draw the fish in.",
+    "category": "places",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Lit Room",
+    "url": "https://claude.ai/artifact/D5pdvChFfvxBsvVNb5KNCJ",
+    "description": "",
+    "category": "places",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Night Garden Path",
+    "url": "https://claude.ai/artifact/KdumHwgQqEz4VLgqujmH5F",
+    "description": "",
+    "category": "places",
+    "source": "explore",
+    "publisher": {
+      "handle": "tammy",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Droste",
+    "url": "https://claude.ai/artifact/RjZStie469yP8BUZGKAiUY",
+    "description": "HTML-in-Canvas showcase: a wall of painted tiles made of live HTML that repeats itself in a spiral.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Sticker Pack",
+    "url": "https://claude.ai/artifact/1xVGyvoE7LC9N3m1VGaUF4",
+    "description": "Sticker sheet that peels like the real thing + sfx! Duplicate and add your own images :)",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "cindy",
+      "type": "user"
+    }
+  },
+  {
+    "title": "Dustline Rally",
+    "url": "https://claude.ai/artifact/LBxDPoTQBmTgztAWUWUQBp",
+    "description": "Top-down pixel rally racer with multiple levels and realistic arcade-feeling controls",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "bye",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Swarm",
+    "url": "https://claude.ai/artifact/NfKoLhxvZ9AcX32i9CBvHU",
+    "description": "HTML-in-Canvas showcase: a live web page that breaks into a swarm and settles again.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Knitted Page",
+    "url": "https://claude.ai/artifact/Y8uZf2xz48joUiM1nPhxLW",
+    "description": "HTML-in-Canvas showcase: a live web page knitted from yarn.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Rainpane",
+    "url": "https://claude.ai/artifact/CxxmVRwFgSmV9xB7XFsjbf",
+    "description": "HTML-in-Canvas showcase: a live web page seen through beads of water that bend it.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Six Apps, One Cube",
+    "url": "https://claude.ai/artifact/287yYEVG3FekMqofmJkUki",
+    "description": "HTML-in-Canvas showcase: a Rubik's-style cube whose six faces are working web apps.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Event Horizon",
+    "url": "https://claude.ai/artifact/YLk8PESrskZLHiAiyqUZHN",
+    "description": "HTML-in-Canvas showcase: a draggable black hole that bends a live web page and swallows its words.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Jelly",
+    "url": "https://claude.ai/artifact/HGJRkas2J1QTVjctgi5A7V",
+    "description": "HTML-in-Canvas showcase: a live web page set in wobbling jelly.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Ink",
+    "url": "https://claude.ai/artifact/WEmmb18oUbyCSkYyB1JMiB",
+    "description": "HTML-in-Canvas showcase: a live web page that behaves like a fluid you can stir.",
+    "category": "play",
+    "source": "explore",
+    "publisher": {
+      "handle": "felix",
+      "type": "anthropic"
+    }
+  },
+  {
+    "title": "Paper Crane",
+    "url": "https://claude.ai/artifact/LFpDv6knDYutEPLsqvay9F",
+    "description": "",
+    "category": "other",
+    "source": "community",
+    "publisher": {
+      "handle": "shawnwitschen",
+      "type": "user",
+      "x": "ShawnWitschen"
+    },
+    "shared_in": "https://x.com/ShawnWitschen/status/2130783592724758975"
+  }
+]

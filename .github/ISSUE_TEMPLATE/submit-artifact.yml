@@ -1,0 +1,52 @@
+name: Submit an artifact
+description: Share a public Claude artifact with the community
+title: "[Artifact] "
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Artifact link
+      placeholder: https://claude.ai/artifact/...
+    validations:
+      required: true
+  - type: input
+    id: handle
+    attributes:
+      label: Your Claude username
+      description: As in claude.ai/u/<username>
+    validations:
+      required: true
+  - type: input
+    id: x
+    attributes:
+      label: X / Twitter handle (optional)
+  - type: input
+    id: shared_in
+    attributes:
+      label: Link to your announcement post (optional)
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence description
+      description: Max 200 characters
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [team-tools, creative-tools, personal-tools, learning, places, play, other]
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checklist
+      options:
+        - label: The artifact is public and I made it.
+          required: true
