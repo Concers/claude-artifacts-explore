@@ -38,7 +38,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## 📋 The list
 
 <!-- LIST:START -->
-**82 artifacts** from **25 creators**: 47 listed on Claude Explore, 35 shared by the community.
+**83 artifacts** from **26 creators**: 47 listed on Claude Explore, 36 shared by the community.
 
 [⭐ Featured](#-featured) · [🤝 Team tools](#-team-tools) · [🎨 Creative tools](#-creative-tools) · [🧰 Personal tools](#-personal-tools) · [🔭 Learning about the world](#-learning-about-the-world) · [🏡 Places you can step into](#-places-you-can-step-into) · [🎮 Things to play with](#-things-to-play-with) · [💼 Business & marketing](#-business--marketing) · [✨ Other](#-other) · [👥 Creators](#-creators)
 
@@ -160,6 +160,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Google Ads Change History Timeline](https://claude.ai/artifact/MejeYJVEQBb7gcihYX2ziT) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 | [Google Ads Schedule Heatmap](https://claude.ai/artifact/U2FybjdEgnjcVmt7xRRQz6) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 | [Google Analytics 4 Audit](https://claude.ai/artifact/Y2ddwE1CbZG4uVxSoxdGuJ) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [Kripto Korku Göstergesi](https://claude.ai/artifact/4r6sFZgQtvd9cGxwC6tRcT) | A crypto fear-and-greed style indicator (Turkish). | [@talhainfal](https://claude.ai/u/talhainfal) · [𝕏](https://x.com/talhainfal) | [Community](https://x.com/Talhainfal/status/2130763142057935104) |
 | [Meta Ads Audit](https://claude.ai/artifact/XnqLE2oJnsHvAoK8TWSxRK) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 | [PMax Channel Split](https://claude.ai/artifact/VHChNb98zmvwezd8AHi45F) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 
@@ -198,6 +199,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | @nathaniel (Anthropic) | [claude.ai/u/nathaniel](https://claude.ai/u/nathaniel) | 1 |
 | @shawnwitschen (User) | [claude.ai/u/shawnwitschen](https://claude.ai/u/shawnwitschen) | 1 |
 | @stella (User) | [claude.ai/u/stella](https://claude.ai/u/stella) | 1 |
+| @talhainfal (User) | [claude.ai/u/talhainfal](https://claude.ai/u/talhainfal) | 1 |
 | @zaid (User) | [claude.ai/u/zaid](https://claude.ai/u/zaid) | 1 |
 <!-- LIST:END -->
 

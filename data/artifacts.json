@@ -953,5 +953,18 @@
       "type": "user",
       "x": "akifkartalci"
     }
+  },
+  {
+    "title": "Kripto Korku Göstergesi",
+    "url": "https://claude.ai/artifact/4r6sFZgQtvd9cGxwC6tRcT",
+    "description": "A crypto fear-and-greed style indicator (Turkish).",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "talhainfal",
+      "type": "user",
+      "x": "talhainfal"
+    },
+    "shared_in": "https://x.com/Talhainfal/status/2130763142057935104"
   }
 ]
