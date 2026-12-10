@@ -941,5 +941,17 @@
       "handle": "joyboy",
       "type": "user"
     }
+  },
+  {
+    "title": "E-commerce Plan 2027",
+    "url": "https://claude.ai/artifact/T3KK5KxaMYaydRmqVuvkd3",
+    "description": "",
+    "category": "business",
+    "source": "community",
+    "publisher": {
+      "handle": "akif",
+      "type": "user",
+      "x": "akifkartalci"
+    }
   }
 ]

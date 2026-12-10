@@ -38,7 +38,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## 📋 The list
 
 <!-- LIST:START -->
-**81 artifacts** from **24 creators**: 47 listed on Claude Explore, 34 shared by the community.
+**82 artifacts** from **25 creators**: 47 listed on Claude Explore, 35 shared by the community.
 
 [⭐ Featured](#-featured) · [🤝 Team tools](#-team-tools) · [🎨 Creative tools](#-creative-tools) · [🧰 Personal tools](#-personal-tools) · [🔭 Learning about the world](#-learning-about-the-world) · [🏡 Places you can step into](#-places-you-can-step-into) · [🎮 Things to play with](#-things-to-play-with) · [💼 Business & marketing](#-business--marketing) · [✨ Other](#-other) · [👥 Creators](#-creators)
 
@@ -154,6 +154,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | Artifact | Description | Publisher | Source |
 |---|---|---|---|
 | [Cross-channel ad dashboard](https://claude.ai/artifact/MLo7QnBGHoefNkit4vunLo) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
+| [E-commerce Plan 2027](https://claude.ai/artifact/T3KK5KxaMYaydRmqVuvkd3) | — | [@akif](https://claude.ai/u/akif) · [𝕏](https://x.com/akifkartalci) | Community |
 | [GA4 Customer Journey Flow](https://claude.ai/artifact/MVXG54evgamkMWswmaKE2u) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 | [Google Ads Audit](https://claude.ai/artifact/UhTQFooe5MSHABJzZfWSTj) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
 | [Google Ads Change History Timeline](https://claude.ai/artifact/MejeYJVEQBb7gcihYX2ziT) | Marketing report that opens on a sample account; copy it and connect Markifact to run it on your data. | [@markifact](https://claude.ai/u/markifact) | [Community](https://www.markifact.com/blog/claude-artifacts-for-marketing) |
@@ -186,6 +187,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | @chris (Anthropic) | [claude.ai/u/chris](https://claude.ai/u/chris) | 2 |
 | @hareem (Anthropic) | [claude.ai/u/hareem](https://claude.ai/u/hareem) | 2 |
 | @josefina (Anthropic) | [claude.ai/u/josefina](https://claude.ai/u/josefina) | 2 |
+| @akif (User) | [claude.ai/u/akif](https://claude.ai/u/akif) | 1 |
 | @ay (Anthropic) | [claude.ai/u/ay](https://claude.ai/u/ay) | 1 |
 | @boris (Anthropic) | [claude.ai/u/boris](https://claude.ai/u/boris) | 1 |
 | @cindy (User) | [claude.ai/u/cindy](https://claude.ai/u/cindy) | 1 |
