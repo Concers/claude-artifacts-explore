@@ -50,8 +50,10 @@ def load():
             if not str(it.get(k, "")).strip():
                 fail(f"{where}: missing '{k}'")
         pub = it.get("publisher") or {}
-        if not HANDLE_RE.match(str(pub.get("handle", ""))):
+        if pub.get("handle") is not None and not HANDLE_RE.match(str(pub["handle"])):
             fail(f"{where}: publisher.handle must be the Claude username (claude.ai/u/<handle>)")
+        if not pub.get("handle") and not pub.get("x"):
+            fail(f"{where}: publisher needs a Claude 'handle' or an 'x' handle")
         if pub.get("type") not in PUBLISHER_TYPES:
             fail(f"{where}: publisher.type must be 'anthropic' or 'user'")
         if it["category"] not in CATEGORIES:
@@ -76,8 +78,15 @@ def anchor(label):
     return re.sub(r"[^a-z0-9 -]", "", label.lower()).replace(" ", "-")
 
 
+def creator_key(it):
+    p = it["publisher"]
+    return p["handle"] if p.get("handle") else f"x:{p['x']}"
+
+
 def publisher_cell(it):
     p = it["publisher"]
+    if not p.get("handle"):
+        return f"[@{esc(p['x'])} on 𝕏](https://x.com/{p['x']})"
     cell = f"[@{esc(p['handle'])}](https://claude.ai/u/{p['handle']})"
     if p["type"] == "anthropic":
         cell += " · Anthropic"
@@ -97,7 +106,7 @@ def source_cell(it):
 def render(items):
     out = []
     n_exp = sum(1 for i in items if i["source"] == "explore")
-    creators = Counter(i["publisher"]["handle"] for i in items)
+    creators = Counter(creator_key(i) for i in items)
     out.append(f"**{len(items)} artifacts** from **{len(creators)} creators**: "
                f"{n_exp} listed on Claude Explore, {len(items) - n_exp} shared by the community.\n")
     toc = [f"[{CATEGORIES[c]}](#{anchor(CATEGORIES[c])})"
@@ -115,10 +124,13 @@ def render(items):
             out.append(f"| [{esc(i['title'])}]({i['url']}) | {esc(i.get('description') or '—')} "
                        f"| {publisher_cell(i)} | {source_cell(i)} |")
     out.append("\n### 👥 Creators\n")
+    out.append("Creators with a public Claude profile. Artifacts shared on X without a known profile are credited to the X account in the tables above.\n")
     out.append("| Creator | Profile | Artifacts |")
     out.append("|---|---|---|")
-    types = {i["publisher"]["handle"]: i["publisher"]["type"] for i in items}
-    for h, c in sorted(creators.items(), key=lambda x: (-x[1], x[0])):
+    types = {creator_key(i): i["publisher"]["type"] for i in items}
+    for h, c in sorted(creators.items(), key=lambda x: (-x[1], x[0].lower())):
+        if h.startswith("x:"):
+            continue
         who = "Anthropic" if types[h] == "anthropic" else "User"
         out.append(f"| @{h} ({who}) | [claude.ai/u/{h}](https://claude.ai/u/{h}) | {c} |")
     return "\n".join(out) + "\n"

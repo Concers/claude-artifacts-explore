@@ -33,7 +33,7 @@ Add an object to the array in [`data/artifacts.json`](data/artifacts.json):
 | `description` | – | One sentence, max 200 characters |
 | `category` | ✅ | `featured`, `team-tools`, `creative-tools`, `personal-tools`, `learning`, `places`, `play`, `business`, `other` |
 | `source` | ✅ | `community` for your submissions. `explore` is only for artifacts listed on claude.ai/explore |
-| `publisher.handle` | ✅ | Your Claude username, as in `claude.ai/u/<handle>` |
+| `publisher.handle` | ✅* | Your Claude username, as in `claude.ai/u/<handle>` (*or give `publisher.x` if you have no public profile) |
 | `publisher.type` | ✅ | `user`, or `anthropic` for Anthropic staff |
 | `publisher.x` | – | Your X/Twitter handle |
 | `shared_in` | – | Link to the post where you announced it |
