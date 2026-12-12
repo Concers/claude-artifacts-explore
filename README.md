@@ -38,7 +38,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ## 📋 The list
 
 <!-- LIST:START -->
-**456 artifacts** from **244 creators**: 47 listed on Claude Explore, 409 shared by the community.
+**487 artifacts** from **244 creators**: 47 listed on Claude Explore, 440 shared by the community.
 
 [⭐ Featured](#-featured) · [🤝 Team tools](#-team-tools) · [🎨 Creative tools](#-creative-tools) · [🧰 Personal tools](#-personal-tools) · [🔭 Learning about the world](#-learning-about-the-world) · [🏡 Places you can step into](#-places-you-can-step-into) · [🎮 Things to play with](#-things-to-play-with) · [💼 Business & marketing](#-business--marketing) · [✨ Other](#-other) · [👥 Creators](#-creators)
 
@@ -74,11 +74,13 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Handover](https://claude.ai/artifact/QoqA6wDFbdjiWyHorj7Ho4) | — | [@tangenjm](https://claude.ai/u/tangenjm) · [𝕏](https://x.com/tangenjm) | [Community](https://x.com/tangenjm/status/2130797250188366310) |
 | [Harbor Retro](https://claude.ai/artifact/4ZvujyC8pTpFJPQJXt9Rab) | — | [@si](https://claude.ai/u/si) · [𝕏](https://x.com/four44) | [Community](https://x.com/four44/status/2130984533306806727) |
 | [Mailvyo](https://claude.ai/artifact/LbGmkbHEFSG7aUwZkkrcYE) | — | [@jacobm](https://claude.ai/u/jacobm) · [𝕏](https://x.com/Jacobmalherbe21) | [Community](https://x.com/Jacobmalherbe21/status/2130774942346326095) |
+| [Question Lanterns](https://claude.ai/artifact/3DfVoB5bvsRF95TeXDKf47) | — | [@sean](https://claude.ai/u/sean) · Anthropic | Community |
 | [TaskBoard](https://claude.ai/artifact/TCSoFLQAuoRR3zvXMHxThn) | — | [@ayush](https://claude.ai/u/ayush) · [𝕏](https://x.com/aj_livess) | [Community](https://x.com/aj_livess/status/2130923966927921551) |
 | [Team Zine (mikeyk)](https://claude.ai/artifact/W2SN2vp1rPdZ1xoAG4L5aN) | — | [@mikeyk](https://claude.ai/u/mikeyk) · Anthropic · [𝕏](https://x.com/mikeyk) | [Community](https://x.com/mikeyk/status/2130742276846649370) |
 | [Thank you, builders · the wall](https://claude.ai/artifact/DtuNCRVSeJMgTim55XA5SV) | — | [@buildwithvenkey on 𝕏](https://x.com/buildwithvenkey) | [Community](https://x.com/buildwithvenkey/status/2131003501606027568) |
 | [Triage — The minimal email inbox](https://claude.ai/artifact/EMvg6Qpz4eP1XekiurZm26) | — | [@bye](https://claude.ai/u/bye) · Anthropic · [𝕏](https://x.com/RobertJBye) | [Community](https://x.com/RobertJBye/status/2130756516424605868) |
 | [Vibe Edit Feedback](https://claude.ai/artifact/Lz9Db9n4xAwXoZ7UF7V39a) | — | [@paytonbilodeau](https://claude.ai/u/paytonbilodeau) · [𝕏](https://x.com/paytonbilodeau) | [Community](https://x.com/paytonbilodeau/status/2130757785860350251) |
+| [Vibe Package](https://claude.ai/artifact/98WuK2yd9jo1yGYh1XohER) | — | [@paytonbilodeau](https://claude.ai/u/paytonbilodeau) · [𝕏](https://x.com/paytonbilodeau) | Community |
 | [きなこ出席カード](https://claude.ai/artifact/D23z5QWPKrjUzLPJgs6FRm) | — | [@fond_very_fond on 𝕏](https://x.com/fond_very_fond) | [Community](https://x.com/fond_very_fond/status/2131002488178549066) |
 | [社内マニュアルQ&Aの導入デモ](https://claude.ai/artifact/CLB3nb1nEsN9RGubZ9f2C3) | — | [@ai_support_kita on 𝕏](https://x.com/ai_support_kita) | [Community](https://x.com/ai_support_kita/status/2130982105954099454) |
 
@@ -97,6 +99,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [3D Greeting Card](https://claude.ai/artifact/25P1USEskcnN6XcnWKJUz5) | A 3D holiday card with your own message and photo. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
 | [Achievement Patches](https://claude.ai/artifact/CkBmq3efCWudDJcMnn8LXe) | — | [@zachery](https://claude.ai/u/zachery) · [𝕏](https://x.com/ZacheryNielson) | [Community](https://x.com/ZacheryNielson/status/2130830928163254602) |
 | [Analog Tasks Card](https://claude.ai/artifact/2KVq5LaaWJMBbqTPypKW1M) | — | [@ferminrp on 𝕏](https://x.com/ferminrp) | [Community](https://x.com/ferminrp/status/2131139392215634116) |
+| [Archive Footer — 3 Directions](https://claude.ai/artifact/5Gbn4Qa1pzc11eCi7ea291) | — | [@zachery](https://claude.ai/u/zachery) · [𝕏](https://x.com/ZacheryNielson) | Community |
 | [ASTRAL MARKSMAN — Live2D Cinema Still](https://claude.ai/artifact/WnCzxoZ1C42S7ZbzfcTgXV) | — | [@amun_dgx on 𝕏](https://x.com/amun_dgx) | [Community](https://x.com/amun_dgx/status/2130700168865722744) |
 | [Atelier Nocturne — NeDO Web Sim Shirt](https://claude.ai/artifact/4LicFHHL7S14vFuYZrM4hT) | — | [@nabendu82 on 𝕏](https://x.com/nabendu82) | [Community](https://x.com/nabendu82/status/2130724156031332429) |
 | [Aura Polaroid](https://claude.ai/artifact/EKuQWvnwLoF5iWTFhY6Tp4) | — | [@grace](https://claude.ai/u/grace) · Anthropic · [𝕏](https://x.com/jueungraceyun) | [Community](https://x.com/jueungraceyun/status/2130752988750676293) |
@@ -108,6 +111,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Claude's time card](https://claude.ai/artifact/Rq34XDH4S3MVaDVoQ4HtcA) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
 | [Closet Archive](https://claude.ai/artifact/QkGZJ44UGNug5SUDPKTstJ) | — | [@grace](https://claude.ai/u/grace) · Anthropic · [𝕏](https://x.com/jueungraceyun) | [Community](https://x.com/jueungraceyun/status/2130752988750676293) |
 | [Color Chart](https://claude.ai/artifact/YNqnCU6TBDgpoARg53vJHo) | — | [@px_closet on 𝕏](https://x.com/px_closet) | [Community](https://x.com/px_closet/status/2130973991993298964) |
+| [Corduroy](https://claude.ai/artifact/FJ2TZcs9jqUWK9RLSPqG2V) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2131553932610519318) |
 | [Dapplecombe Tea](https://claude.ai/artifact/SVgwQ5KjTezjoJVxCkRjPM) | — | [@dfein](https://claude.ai/u/dfein) · [𝕏](https://x.com/dfeinition) | [Community](https://x.com/dfeinition/status/2130745821888991582) |
 | [Darkroom photo editor](https://claude.ai/artifact/5Lfpc6LTuw97KHUFWTQfYF) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
 | [Departures: Scheduled Posts Board](https://claude.ai/artifact/WknkyMmgyrFSjQDCVRf2Q7) | — | [@peturgeorgievv on 𝕏](https://x.com/peturgeorgievv) | [Community](https://x.com/peturgeorgievv/status/2130961159977390180) |
@@ -152,14 +156,17 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Tanque pixel art apilado](https://claude.ai/artifact/EZ95LDZJB9x3TNiKBxxEBx) | — | [@MauroSamper on 𝕏](https://x.com/MauroSamper) | [Community](https://x.com/MauroSamper/status/2131001132734374160) |
 | [The Last Boring Slide](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah) | — | [@nani6886 on 𝕏](https://x.com/nani6886) | [Community](https://x.com/nani6886/status/2131242482247877049) |
 | [The Paper Desk](https://claude.ai/artifact/BKGBk584YpYtxBebEQsYSm) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
+| [THE THREE UNIFIERS — ukiyo-cut v0.1](https://claude.ai/artifact/KPXaMLTFjc5uDttJMmN9so) | — | [@fuji](https://claude.ai/u/fuji) · [𝕏](https://x.com/yoshifujidesign) | Community |
 | [The World's Worst Notepad](https://claude.ai/artifact/MsZt9wSkTWEXZQrBRT3dw9) | — | [@life](https://claude.ai/u/life) · [𝕏](https://x.com/prettierweb) | [Community](https://x.com/prettierweb/status/2131137011319001577) |
 | [Two-Roll Color Mill](https://claude.ai/artifact/KkNWDyF1fvH5jsS424uT7R) | — | [@dfein](https://claude.ai/u/dfein) · [𝕏](https://x.com/dfeinition) | [Community](https://x.com/dfeinition/status/2130745821888991582) |
+| [Visual Explorer — Email templates](https://claude.ai/artifact/REA1npbWydsF2cN92n9nED) | — | [@zachery](https://claude.ai/u/zachery) · [𝕏](https://x.com/ZacheryNielson) | Community |
 | [what do you love?](https://claude.ai/artifact/URiA8PbpUWDbJpzpf3dXZV) | — | [@kev](https://claude.ai/u/kev) · [𝕏](https://x.com/kevin_t_ngo) | Community |
 | [Where the Leaves Go](https://claude.ai/artifact/DPtgehGNHQdhssZ1aXSBpH) | — | [@dfein](https://claude.ai/u/dfein) · [𝕏](https://x.com/dfeinition) | [Community](https://x.com/dfeinition/status/2130745821888991582) |
 | [Winter Underfoot](https://claude.ai/artifact/HiYuhpftdR7SXJpFF5WQEo) | — | [@dfein](https://claude.ai/u/dfein) · [𝕏](https://x.com/dfeinition) | [Community](https://x.com/dfeinition/status/2130745821888991582) |
 | [Wryneck Image Editor](https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
 | [Yichen Studio](https://claude.ai/artifact/6EdDLpaJmEcMZxM1pbGRFt) | — | [@yichen](https://claude.ai/u/yichen) · [𝕏](https://x.com/Lumosous) | [Community](https://x.com/Lumosous/status/2131053670288720001) |
 | [ZigZag](https://claude.ai/artifact/D6WwBcu8psiZJDZQBkgohY) | — | [@kath](https://claude.ai/u/kath) · [𝕏](https://x.com/simpsoka) | [Community](https://x.com/simpsoka/status/2131121037740060729) |
+| [ZN Objects Store · Five directions](https://claude.ai/artifact/YAj6hisvmtTGEKwQYxQUCH) | — | [@zachery](https://claude.ai/u/zachery) · [𝕏](https://x.com/ZacheryNielson) | Community |
 | [うちの子キラシールメーカー](https://claude.ai/artifact/6aJPc3v68PfQrQRQ6gmQV7) | — | [@muzai711 on 𝕏](https://x.com/muzai711) | [Community](https://x.com/muzai711/status/2131019554646319404) |
 | [ヒマワリの一日](https://claude.ai/artifact/17ALhuR5QGE5KTPeHiYHMd) | — | [@TjHotbj4 on 𝕏](https://x.com/TjHotbj4) | [Community](https://x.com/TjHotbj4/status/2131043783546675461) |
 | [触覚（仮）が付いた日](https://claude.ai/artifact/K5NBEvT5tyEYFQAzygQSdA) | — | [@torytorybird on 𝕏](https://x.com/torytorybird) | [Community](https://x.com/torytorybird/status/2130896639141552422) |
@@ -187,9 +194,11 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Beat the Closing Clock \| DSPToolsHQ](https://claude.ai/artifact/JRfdsqrDx5hqphMX3B7pBm) | — | [@Nymrel on 𝕏](https://x.com/Nymrel) | [Community](https://x.com/Nymrel/status/2130784364330180938) |
 | [Bonsai Break Reminder](https://claude.ai/artifact/CsY7W4pcs1L6YD2ugE1m6Q) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
 | [Bookvyo](https://claude.ai/artifact/RpDf99XEcK56xBBwG3emkp) | — | [@jacobm](https://claude.ai/u/jacobm) · [𝕏](https://x.com/Jacobmalherbe21) | [Community](https://x.com/Jacobmalherbe21/status/2130774942346326095) |
+| [Busy Sign](https://claude.ai/artifact/3Sv7cdEoQavikiA98m8Av1) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [Career Compass](https://claude.ai/artifact/Hb7n1y5mGbPC7kFw4x8GVM) | — | [@benschippers](https://claude.ai/u/benschippers) · [𝕏](https://x.com/BenjaminSc7519) | [Community](https://x.com/BenjaminSc7519/status/2130875856453271758) |
 | [Claude Code shop manual](https://claude.ai/artifact/YMDCDaCaW3M9wvkY2Kxy5d) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
 | [Claude Wrapped](https://claude.ai/artifact/KMCE29RqrDKKSh6oSwZrSs) | — | [@si](https://claude.ai/u/si) · [𝕏](https://x.com/four44) | [Community](https://x.com/four44/status/2130984533306806727) |
+| [Creative Problem Solving](https://claude.ai/artifact/1e9F78LdTdru42dW8ePHrj) | — | [@si](https://claude.ai/u/si) · [𝕏](https://x.com/four44) | Community |
 | [Cupdex](https://claude.ai/artifact/UAiRYCAFBZgc2YbTw6DL4T) | — | [@austin_hurwitz on 𝕏](https://x.com/austin_hurwitz) | [Community](https://x.com/austin_hurwitz/status/2131037439061807523) |
 | [Debris Space Junk Tracker](https://claude.ai/artifact/5wiYBbpnSkHbGFsxtAGXsd) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
 | [Eastside Table Picker](https://claude.ai/artifact/UerzWN4cPssrGUWmpwuCGp) | — | [@hansraj316](https://claude.ai/u/hansraj316) · [𝕏](https://x.com/Wheres_TheFood_) | [Community](https://x.com/Wheres_TheFood_/status/2131024766559813863) |
@@ -206,8 +215,11 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Ireland Golf Trip Planner](https://claude.ai/artifact/XaNdDH5v9mqvYE62c2ZBqH) | — | [@HUB](https://claude.ai/u/HUB) · [𝕏](https://x.com/RickBakas) | [Community](https://x.com/RickBakas/status/2131105795563782457) |
 | [JDrive](https://claude.ai/artifact/1wndnAygi4uVmsfmmzFepb) | — | [@jacobm](https://claude.ai/u/jacobm) · [𝕏](https://x.com/Jacobmalherbe21) | [Community](https://x.com/Jacobmalherbe21/status/2130774942346326095) |
 | [Kalori kamerası](https://claude.ai/artifact/MBeuLkexEMXVQsXocXwfTX) | — | [@KaanTheBaboMan on 𝕏](https://x.com/KaanTheBaboMan) | [Community](https://x.com/KaanTheBaboMan/status/2131062091003928804) |
+| [Make New Habits Stick](https://claude.ai/artifact/Ug5WLj4QgvCZe2zsKWuZAD) | — | [@josefina](https://claude.ai/u/josefina) · Anthropic | Community |
 | [Markdown Web Reader Profile](https://claude.ai/artifact/M8QEXf2B2CCy833PvHvPvv) | — | [@donpark on 𝕏](https://x.com/donpark) | [Community](https://x.com/donpark/status/2130755976500547698) |
+| [Mini Rack Planner](https://claude.ai/artifact/JtuVZvutuvqwZdHpCFfUwg) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [Mock interviewer](https://claude.ai/artifact/RnHyUsGHzJr4F5m1upogDi) | — | [@benschippers](https://claude.ai/u/benschippers) · [𝕏](https://x.com/BenjaminSc7519) | [Community](https://x.com/BenjaminSc7519/status/2130875856453271758) |
+| [My Bookshelf](https://claude.ai/artifact/15K3Kv9KjLqTjtmAoB19dJ) | — | [@tammy](https://claude.ai/u/tammy) · Anthropic | Community |
 | [Notion AI Alt](https://claude.ai/artifact/YEiRpvVF5CF2rVZrBeiWrq) | — | [@Feng_YQ on 𝕏](https://x.com/Feng_YQ) | [Community](https://x.com/Feng_YQ/status/2131048794347491473) |
 | [Offer call rehearsal](https://claude.ai/artifact/N9QzqyXZ9d134XZSLiuo2c) | — | [@benschippers](https://claude.ai/u/benschippers) · [𝕏](https://x.com/BenjaminSc7519) | [Community](https://x.com/BenjaminSc7519/status/2130875856453271758) |
 | [Paris on Foot](https://claude.ai/artifact/AohW4k7oHGoUsY3eGbEvHi) | — | [@thegreatola on 𝕏](https://x.com/thegreatola) | [Community](https://x.com/thegreatola/status/2130784122654126394) |
@@ -215,9 +227,12 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Phosphor File Manager](https://claude.ai/artifact/UtJhPrH24ejRTTWRtohwbx) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
 | [Prayer Cloud](https://claude.ai/artifact/NCMaU7vQGdFV47PGUcjxpD) | — | [@jacobm](https://claude.ai/u/jacobm) · [𝕏](https://x.com/Jacobmalherbe21) | [Community](https://x.com/Jacobmalherbe21/status/2130774942346326095) |
 | [PrepQ Free Tools](https://claude.ai/artifact/1q6AprHMfroppafhGVZRj6) | — | [@keithschmidtmd](https://claude.ai/u/keithschmidtmd) · [𝕏](https://x.com/KeithSchmidt_) | [Community](https://x.com/KeithSchmidt_/status/2130786836410707975) |
+| [Scientific Calculator](https://claude.ai/artifact/S12CtWKZN6D2yrnwytDC9E) | — | [@boris](https://claude.ai/u/boris) · Anthropic | Community |
 | [Sift Folder Automations](https://claude.ai/artifact/BDCr8b2L6rbJQXhsztAL2x) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
+| [Sportifacts Playbook](https://claude.ai/artifact/6AywEc9m7dqcQSiW1d3TeJ) | — | [@dickson](https://claude.ai/u/dickson) · Anthropic | Community |
 | [SUV Short List](https://claude.ai/artifact/Vy3wz4YDFP4iy1939GerA2) | — | [@hansraj316](https://claude.ai/u/hansraj316) · [𝕏](https://x.com/Wheres_TheFood_) | [Community](https://x.com/Wheres_TheFood_/status/2131024766559813863) |
 | [Tally Todo App](https://claude.ai/artifact/KJZ1RnWQgTbUe531BtzDik) | — | [@felix](https://claude.ai/u/felix) · Anthropic · [𝕏](https://x.com/felixrieseberg) | [Community](https://x.com/felixrieseberg/status/2130750619686474144) |
+| [The Repair Shop](https://claude.ai/artifact/JTpZDB3Qt1mmQEqjLkLYsK) | — | [@josefina](https://claude.ai/u/josefina) · Anthropic | Community |
 | [The Spared List](https://claude.ai/artifact/EWKJUsnc5dgoWM1jtoeEQ9) | — | [@jayypatel18 on 𝕏](https://x.com/jayypatel18) | [Community](https://x.com/jayypatel18/status/2131026930606690591) |
 | [The Stable](https://claude.ai/artifact/Pp9YCZMmS6UQvmv6F9WJWW) | — | [@jacobm](https://claude.ai/u/jacobm) · [𝕏](https://x.com/Jacobmalherbe21) | [Community](https://x.com/Jacobmalherbe21/status/2130774942346326095) |
 | [Toolbench: 541 tools for Claude users](https://claude.ai/artifact/EiAytWUTxGesvDn2jMP4JL) | — | [@nbr](https://claude.ai/u/nbr) · [𝕏](https://x.com/nebhron) | [Community](https://x.com/nebhron/status/2131014332775567529) |
@@ -262,6 +277,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Faktencheck klima-wahrheiten.de](https://claude.ai/artifact/T5pSc9EDRfFgMthEnJmCmr) | — | [@IBergwiesel on 𝕏](https://x.com/IBergwiesel) | [Community](https://x.com/IBergwiesel/status/2130722270041776593) |
 | [Far-UVC event odds](https://claude.ai/artifact/WpAVSeFR1VQ1F1ceDQ3Jfa) | — | [@drethelin on 𝕏](https://x.com/drethelin) | [Community](https://x.com/drethelin/status/2130906872815419472) |
 | [History in Miniature](https://claude.ai/artifact/UFYq6FSAQfpC5JujQB3xRh) | — | [@fuji](https://claude.ai/u/fuji) · [𝕏](https://x.com/yoshifujidesign) | [Community](https://x.com/yoshifujidesign/status/2130951770050580627) |
+| [Home Depot, Illustrated](https://claude.ai/artifact/RdE6uE7WozcP2MLfx3BDky) | — | [@boris](https://claude.ai/u/boris) · Anthropic | Community |
 | [HookahBattle 投票ガイド](https://claude.ai/artifact/BsFiBQjeh47HB6WHQpEhva) | — | [@Leader731 on 𝕏](https://x.com/Leader731) | [Community](https://x.com/Leader731/status/2130702116285207028) |
 | [How Your Ear Works](https://claude.ai/artifact/PoRd9EDfg45iTH8F94xBHT) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
 | [HTML-in-Canvas Explained](https://claude.ai/artifact/7cCNqKnoFSoib9SuNLB3vk) | — | [@thinkdj on 𝕏](https://x.com/thinkdj) | [Community](https://x.com/thinkdj/status/2131016721482059996) |
@@ -270,6 +286,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Into the Drift field guide](https://claude.ai/artifact/BRXaczyGkNoxEgemLzdb6y) | — | [@illionotherside on 𝕏](https://x.com/illionotherside) | [Community](https://x.com/illionotherside/status/2131076854022869191) |
 | [Into the Drift field guide (2)](https://claude.ai/artifact/5AtV9NAnwgn1SSwYBHyoFG) | — | [@JayBClassics on 𝕏](https://x.com/JayBClassics) | [Community](https://x.com/JayBClassics/status/2130900310788890926) |
 | [Kirk Scientology Timeline](https://claude.ai/artifact/TwqmERatU7Z9EPThRuHUXK) | — | [@jestep27 on 𝕏](https://x.com/jestep27) | [Community](https://x.com/jestep27/status/2130691160570044908) |
+| [Klangfiguren](https://claude.ai/artifact/UYG1378D7TA1NaG8qsLph1) | — | [@gregd](https://claude.ai/u/gregd) · [𝕏](https://x.com/Greg_TheBuilder) | Community |
 | [Kármán's Street](https://claude.ai/artifact/HX8W5uKjchLtk1b8dB2Rcr) | — | [@gregd](https://claude.ai/u/gregd) · [𝕏](https://x.com/Greg_TheBuilder) | [Community](https://x.com/Greg_TheBuilder/status/2131009267650244621) |
 | [Lean, encoded in Lean](https://claude.ai/artifact/Wn1SYKQvfRn2sdUt9DVZME) | — | [@mengwong on 𝕏](https://x.com/mengwong) | [Community](https://x.com/mengwong/status/2130971187530576176) |
 | [Learn My Students](https://claude.ai/artifact/B872WcewkJFVyR8tTDJLuu) | — | [@tangenjm](https://claude.ai/u/tangenjm) · [𝕏](https://x.com/tangenjm) | [Community](https://x.com/tangenjm/status/2130797250188366310) |
@@ -283,7 +300,9 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Opina sobre el PGD](https://claude.ai/artifact/FQiV1AYL5z1LFn9urgb5LU) | — | [@vfbolland on 𝕏](https://x.com/vfbolland) | [Community](https://x.com/vfbolland/status/2131070670742425761) |
 | [Panorama do encarceramento no Brasil](https://claude.ai/artifact/JyWMUReyoRY4JUUgFNLpAK) | — | [@lipethehater on 𝕏](https://x.com/lipethehater) | [Community](https://x.com/lipethehater/status/2131042793283871188) |
 | [Participar cuenta · PGD 2027–2047](https://claude.ai/artifact/WhHmHzWLxMHQA5LisDS8Bo) | — | [@vfbolland on 𝕏](https://x.com/vfbolland) | [Community](https://x.com/vfbolland/status/2131177905086460129) |
+| [Pitch Practice](https://claude.ai/artifact/PS3vniGXc6qWHaqcJwDhq2) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [Pocket Black Hole](https://claude.ai/artifact/6B1MW4o8hE8Q58QJCFdW6K) | — | [@gregd](https://claude.ai/u/gregd) · [𝕏](https://x.com/Greg_TheBuilder) | [Community](https://x.com/Greg_TheBuilder/status/2131009267650244621) |
+| [Projection Atlas](https://claude.ai/artifact/HnXpP2pgtrx61CxdxEe5GN) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [Publikační výkon veřejných vysokých škol a jejich fakult](https://claude.ai/artifact/U293nY2FTpteFJaMYy3Y44) | — | [@ibarvik on 𝕏](https://x.com/ibarvik) | [Community](https://x.com/ibarvik/status/2130886128622358776) |
 | [Reading the Effect Size Table](https://claude.ai/artifact/TUMzq2XhSuitdE8fNMpzAC) | — | [@learningandtheb on 𝕏](https://x.com/learningandtheb) | [Community](https://x.com/learningandtheb/status/2130755875149074943) |
 | [Santiago Bernabéu, built in code](https://claude.ai/artifact/Errp9zDJnKhaoWvZ5teEdd) | — | [@kwelzor on 𝕏](https://x.com/kwelzor) | [Community](https://x.com/kwelzor/status/2131028175446483389) |
@@ -291,15 +310,19 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Sputnik to Starlink: Interactive Satellite Map & Timeline](https://claude.ai/artifact/34Ue91NGZxPgqK1HwVqzsQ) | — | [@timour](https://claude.ai/u/timour) · [𝕏](https://x.com/timourxyz) | [Community](https://x.com/timourxyz/status/2131169085606269156) |
 | [STARSHIP FLIGHT 15 — 3D RECONSTRUCTION](https://claude.ai/artifact/ULVs5REj9tn8PNJfGcSF9k) | — | [@fuji](https://claude.ai/u/fuji) · [𝕏](https://x.com/yoshifujidesign) | [Community](https://x.com/yoshifujidesign/status/2130951770050580627) |
 | [Stop the spillover](https://claude.ai/artifact/W55pEt9TVFbTffv72abtrx) | — | [@drasumant on 𝕏](https://x.com/drasumant) | [Community](https://x.com/drasumant/status/2130949836266738005) |
+| [Tabletop Abacus](https://claude.ai/artifact/TeDSiPmQiyFymZjn8HV1vo) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [The 10 Best Scientific Discoveries of 2026 (So Far)](https://claude.ai/artifact/CDZ8VnmAXtvRPPJUU2Ajvu) | — | [@martin](https://claude.ai/u/martin) · Anthropic · [𝕏](https://x.com/martinamps) | [Community](https://x.com/martinamps/status/2130741355710120041) |
 | [The Alto Files: public records explorer](https://claude.ai/artifact/R81VCWtQKmX7jCkNjj9fYx) | — | [@erindurant42 on 𝕏](https://x.com/erindurant42) | [Community](https://x.com/erindurant42/status/2131136167445725545) |
+| [The Bombe](https://claude.ai/artifact/9Sa8BHZj9NcDszJp9KLUH1) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [The Five Breakthroughs of Human Intelligence](https://claude.ai/artifact/Xd61NHyarvvkPJQEUyZfmi) | — | [@martin](https://claude.ai/u/martin) · Anthropic · [𝕏](https://x.com/martinamps) | [Community](https://x.com/martinamps/status/2130741355710120041) |
 | [The learning car](https://claude.ai/artifact/1KzZv9o4J7Ci7BE2UU7kHj) | — | [@styledelk](https://claude.ai/u/styledelk) · [𝕏](https://x.com/harmophone) | [Community](https://x.com/harmophone/status/2130989484602806460) |
+| [The People's Railway](https://claude.ai/artifact/Lukxs5EwFxfN9S7vvXyM7b) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [The Sera Hypothesis](https://claude.ai/artifact/77ca2mAAo8YhM4jhdZhzC1) | — | [@Mazzy391 on 𝕏](https://x.com/Mazzy391) | [Community](https://x.com/Mazzy391/status/2130783879359496262) |
 | [The Seven Wonders — History in Miniature](https://claude.ai/artifact/57HgTWSQB5qwHZaXyFPrSQ) | — | [@fuji](https://claude.ai/u/fuji) · [𝕏](https://x.com/yoshifujidesign) | [Community](https://x.com/yoshifujidesign/status/2130951770050580627) |
 | [The Song of Rama](https://claude.ai/artifact/Qf1mci2hh6992P34gimEA1) | — | [@hansraj316](https://claude.ai/u/hansraj316) · [𝕏](https://x.com/Wheres_TheFood_) | [Community](https://x.com/Wheres_TheFood_/status/2131024766559813863) |
 | [The source circuit](https://claude.ai/artifact/CmMmjNi29ULoo2MayWbaeP) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
 | [The Vortex That Breaks Navier–Stokes](https://claude.ai/artifact/8P9ET1KDQhCU44uT92NWRu) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
+| [The windowsill physics campaign](https://claude.ai/artifact/BZaS7kH1JBsFkbjGBtMjzu) | — | [@benschippers](https://claude.ai/u/benschippers) · [𝕏](https://x.com/BenjaminSc7519) | Community |
 | [Water Tower Anatomy](https://claude.ai/artifact/1h4RY93XV5q9K1SQT2Yezo) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
 | [Where the power goes](https://claude.ai/artifact/7ENdCWcvu9Snnn8DgNK4Wi) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
 | [X-Ray Explorer](https://claude.ai/artifact/FH5ywKZXCFEyk9HjUxZoo3) | — | [@electrician](https://claude.ai/u/electrician) · [𝕏](https://x.com/walls_jason1) | [Community](https://x.com/walls_jason1/status/2130840448365400493) |
@@ -332,6 +355,8 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Night Garden Path](https://claude.ai/artifact/KdumHwgQqEz4VLgqujmH5F) | — | [@tammy](https://claude.ai/u/tammy) · Anthropic | [Explore](https://claude.ai/explore) |
 | [San Francisco Cable Cars in 3D](https://claude.ai/artifact/EK419Htg3LQpG5iAgeusoR) | — | [@chris](https://claude.ai/u/chris) · Anthropic | [Explore](https://claude.ai/explore) |
 | [The Grand Markup](https://claude.ai/artifact/WgPzNowvy1DGy3jeXhzNMD) | An HTML-in-Canvas demo showcasing how you can make a fun 3D hotel with HTML elements | [@felix](https://claude.ai/u/felix) · Anthropic | [Explore](https://claude.ai/explore) |
+| [24 Days of San Francisco](https://claude.ai/artifact/PqK6WypCHv66dErBkp2ox6) | — | [@stella](https://claude.ai/u/stella) · [𝕏](https://x.com/stellakaval) | Community |
+| [Every Street SF](https://claude.ai/artifact/55THhRB3mvyHJ8cYfcCvec) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 
 ### 🎮 Things to play with
 
@@ -347,9 +372,11 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Six Apps, One Cube](https://claude.ai/artifact/287yYEVG3FekMqofmJkUki) | HTML-in-Canvas showcase: a Rubik's-style cube whose six faces are working web apps. | [@felix](https://claude.ai/u/felix) · Anthropic | [Explore](https://claude.ai/explore) |
 | [Sticker Pack](https://claude.ai/artifact/1xVGyvoE7LC9N3m1VGaUF4) | Sticker sheet that peels like the real thing + sfx! Duplicate and add your own images :) | [@cindy](https://claude.ai/u/cindy) | [Explore](https://claude.ai/explore) |
 | [Swarm](https://claude.ai/artifact/NfKoLhxvZ9AcX32i9CBvHU) | HTML-in-Canvas showcase: a live web page that breaks into a swarm and settles again. | [@felix](https://claude.ai/u/felix) · Anthropic | [Explore](https://claude.ai/explore) |
+| [24-0 Grand Prix Draft](https://claude.ai/artifact/WxZR8FCRqHW4LdGN3if1Nk) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [3D Space Pinball](https://claude.ai/artifact/KyMAqZZdzvwtJX35jeVbmk) | A space pinball table inspired by the Windows 95 classic. | [@peteryang](https://claude.ai/u/peteryang) · [𝕏](https://x.com/petergyang) | [Community](https://x.com/petergyang/status/2130769744773132656) |
 | [Ask the 8-ball](https://claude.ai/artifact/JvhGfndo6iAPQZCy3bLXAt) | — | [@earlyspark](https://claude.ai/u/earlyspark) · [𝕏](https://x.com/rayanastanek) | [Community](https://x.com/rayanastanek/status/2131079501237170680) |
 | [Blind Start/Sit \| DraftADynasty](https://claude.ai/artifact/KUrLV4EoZpGPHtr2QfdfCs) | — | [@DraftADynasty on 𝕏](https://x.com/DraftADynasty) | [Community](https://x.com/DraftADynasty/status/2130815979320234063) |
+| [Buzzer Beater](https://claude.ai/artifact/AaQJ9cfoXV8yGX3wjYxkSE) | — | [@chris](https://claude.ai/u/chris) · Anthropic | Community |
 | [Castle Aldervane](https://claude.ai/artifact/R69aWb5Gd7AAQYtvzHLf5r) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
 | [Claudegotchi](https://claude.ai/artifact/P8xpKFoo3wH7ReTAfcsYNW) | — | [@benschippers](https://claude.ai/u/benschippers) · [𝕏](https://x.com/BenjaminSc7519) | [Community](https://x.com/BenjaminSc7519/status/2130875856453271758) |
 | [Collision Course](https://claude.ai/artifact/T2b4hUR7A5CVLogNbfkm3T) | — | [@gregd](https://claude.ai/u/gregd) · [𝕏](https://x.com/Greg_TheBuilder) | [Community](https://x.com/Greg_TheBuilder/status/2131009267650244621) |
@@ -360,6 +387,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Escape Room: Out of Office](https://claude.ai/artifact/MJ7i9RAMCcFcHLPjNLSKeH) | — | [@earlyspark](https://claude.ai/u/earlyspark) · [𝕏](https://x.com/rayanastanek) | [Community](https://x.com/rayanastanek/status/2131079501237170680) |
 | [Feed Me, Hooman!](https://claude.ai/artifact/QXrvAqCG3FtwgeaMYfntwX) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
 | [FinalQuest v0.16.112 試験版](https://claude.ai/artifact/RMFRZXybZV7Pz7RdCS4z2S) | — | [@Xqm6AFy8dL3336 on 𝕏](https://x.com/Xqm6AFy8dL3336) | [Community](https://x.com/Xqm6AFy8dL3336/status/2130912368154804527) |
+| [Go Figure](https://claude.ai/artifact/GE2ufAsuAEvtnjMEQP9zWT) | — | [@josefina](https://claude.ai/u/josefina) · Anthropic | Community |
 | [Guess the Spot · RideMyPark](https://claude.ai/artifact/NV5fpHc2ZNWvERn6QyC38N) | — | [@TomAndrieu96707 on 𝕏](https://x.com/TomAndrieu96707) | [Community](https://x.com/TomAndrieu96707/status/2131174416289505738) |
 | [Gun Run](https://claude.ai/artifact/KchHjJsrQaaH4SXyCH1pv3) | — | [@kavi](https://claude.ai/u/kavi) · [𝕏](https://x.com/mawnch) | [Community](https://x.com/mawnch/status/2130772038017306710) |
 | [HexSettlers](https://claude.ai/artifact/67QK8C8GHJBVfBnehovk2v) | — | [@life](https://claude.ai/u/life) · [𝕏](https://x.com/prettierweb) | [Community](https://x.com/prettierweb/status/2131137011319001577) |
@@ -368,6 +396,8 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Landfall](https://claude.ai/artifact/TaZeVUcLYgdpg9ft9avvRX) | — | [@gregd](https://claude.ai/u/gregd) · [𝕏](https://x.com/Greg_TheBuilder) | [Community](https://x.com/Greg_TheBuilder/status/2131009267650244621) |
 | [Memory Matching Game](https://claude.ai/artifact/TckFmKBfCZVV9uHQVjWTVV) | — | [@earlyspark](https://claude.ai/u/earlyspark) · [𝕏](https://x.com/rayanastanek) | [Community](https://x.com/rayanastanek/status/2131079501237170680) |
 | [Meta Blocks 4](https://claude.ai/artifact/4vopvJFMhHH3CevDBLZwfr) | — | [@NilsEdison on 𝕏](https://x.com/NilsEdison) | [Community](https://x.com/NilsEdison/status/2131000976517767260) |
+| [Night Vault](https://claude.ai/artifact/MSUpYQnxkXoCFR53kN2QBp) | — | [@boris](https://claude.ai/u/boris) · Anthropic | Community |
+| [Not by the Hair](https://claude.ai/artifact/PJJSMrNeMP58MWxn3SonRC) | — | [@nathaniel](https://claude.ai/u/nathaniel) · Anthropic | Community |
 | [Overdrive](https://claude.ai/artifact/RyZPnbcvuviG6E8LtV4GNG) | — | [@Pal81K on 𝕏](https://x.com/Pal81K) | [Community](https://x.com/Pal81K/status/2131096593034301942) |
 | [OVERDUB — you are the song](https://claude.ai/artifact/1JvPwrqbBkKk455qRnUWHL) | — | [@kevinverse on 𝕏](https://x.com/kevinverse) | [Community](https://x.com/kevinverse/status/2130809290416107834) |
 | [Pelican: A Ride Through the City](https://claude.ai/artifact/8GeDVcUFsW3B7tK6Lj5yVT) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | [Community](https://x.com/addyosmani/status/2130925260404842690) |
@@ -387,6 +417,7 @@ Details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Slide puzzle](https://claude.ai/artifact/E86QbWXMQXZi4FJ9xBXq71) | — | [@earlyspark](https://claude.ai/u/earlyspark) · [𝕏](https://x.com/rayanastanek) | [Community](https://x.com/rayanastanek/status/2131079501237170680) |
 | [Slop or Not?](https://claude.ai/artifact/5GdfpGT7fSWRPSaJP87m4m) | — | [@damianhdez](https://claude.ai/u/damianhdez) · [𝕏](https://x.com/TheDamianHdez) | [Community](https://x.com/TheDamianHdez/status/2131168319973761157) |
 | [Spin Table Tennis](https://claude.ai/artifact/78r3Jyg6JspRvx6emYy8D2) | — | [@Survivors492814 on 𝕏](https://x.com/Survivors492814) | [Community](https://x.com/Survivors492814/status/2130894848228200939) |
+| [Squish](https://claude.ai/artifact/DAZXmgFUMacr1o94sw76kB) | — | [@addy](https://claude.ai/u/addy) · [𝕏](https://x.com/addyosmani) | Community |
 | [Stitches Sampler](https://claude.ai/artifact/9gWw2Q7C6gP3hTmYoSYrLn) | — | [@parhelion318 on 𝕏](https://x.com/parhelion318) | [Community](https://x.com/parhelion318/status/2130691776923201810) |
 | [This Meeting Could Have Been a Dungeon](https://claude.ai/artifact/8Pp8ebwdCs1ZWvAmWN8mBz) | — | [@timour](https://claude.ai/u/timour) · [𝕏](https://x.com/timourxyz) | [Community](https://x.com/timourxyz/status/2130787441992945956) |
 | [Tiny Tanks](https://claude.ai/artifact/NL316nhUSt5XVdfXYM552i) | — | [@staskulesh on 𝕏](https://x.com/staskulesh) | [Community](https://x.com/staskulesh/status/2131077389547618312) |
@@ -552,44 +583,50 @@ Creators with a public Claude profile. Artifacts shared on X without a known pro
 |---|---|---|
 | @felix (Anthropic) | [claude.ai/u/felix](https://claude.ai/u/felix) | 31 |
 | @dfein (User) | [claude.ai/u/dfein](https://claude.ai/u/dfein) | 18 |
-| @fuji (User) | [claude.ai/u/fuji](https://claude.ai/u/fuji) | 16 |
-| @electrician (User) | [claude.ai/u/electrician](https://claude.ai/u/electrician) | 13 |
+| @fuji (User) | [claude.ai/u/fuji](https://claude.ai/u/fuji) | 17 |
+| @electrician (User) | [claude.ai/u/electrician](https://claude.ai/u/electrician) | 14 |
+| @chris (Anthropic) | [claude.ai/u/chris](https://claude.ai/u/chris) | 12 |
+| @gregd (User) | [claude.ai/u/gregd](https://claude.ai/u/gregd) | 10 |
 | @keithschmidtmd (User) | [claude.ai/u/keithschmidtmd](https://claude.ai/u/keithschmidtmd) | 10 |
-| @gregd (User) | [claude.ai/u/gregd](https://claude.ai/u/gregd) | 9 |
+| @tammy (Anthropic) | [claude.ai/u/tammy](https://claude.ai/u/tammy) | 9 |
 | @kev (User) | [claude.ai/u/kev](https://claude.ai/u/kev) | 8 |
 | @markifact (User) | [claude.ai/u/markifact](https://claude.ai/u/markifact) | 8 |
-| @tammy (Anthropic) | [claude.ai/u/tammy](https://claude.ai/u/tammy) | 8 |
+| @addy (User) | [claude.ai/u/addy](https://claude.ai/u/addy) | 7 |
+| @benschippers (User) | [claude.ai/u/benschippers](https://claude.ai/u/benschippers) | 7 |
 | @martin (Anthropic) | [claude.ai/u/martin](https://claude.ai/u/martin) | 7 |
-| @addy (User) | [claude.ai/u/addy](https://claude.ai/u/addy) | 6 |
-| @benschippers (User) | [claude.ai/u/benschippers](https://claude.ai/u/benschippers) | 6 |
 | @bye (Anthropic) | [claude.ai/u/bye](https://claude.ai/u/bye) | 6 |
+| @si (User) | [claude.ai/u/si](https://claude.ai/u/si) | 6 |
 | @earlyspark (User) | [claude.ai/u/earlyspark](https://claude.ai/u/earlyspark) | 5 |
 | @hansraj316 (User) | [claude.ai/u/hansraj316](https://claude.ai/u/hansraj316) | 5 |
 | @indigo (User) | [claude.ai/u/indigo](https://claude.ai/u/indigo) | 5 |
 | @jacobm (User) | [claude.ai/u/jacobm](https://claude.ai/u/jacobm) | 5 |
+| @josefina (Anthropic) | [claude.ai/u/josefina](https://claude.ai/u/josefina) | 5 |
 | @life (User) | [claude.ai/u/life](https://claude.ai/u/life) | 5 |
 | @peteryang (User) | [claude.ai/u/peteryang](https://claude.ai/u/peteryang) | 5 |
-| @si (User) | [claude.ai/u/si](https://claude.ai/u/si) | 5 |
 | @ahmed (User) | [claude.ai/u/ahmed](https://claude.ai/u/ahmed) | 4 |
 | @auny (User) | [claude.ai/u/auny](https://claude.ai/u/auny) | 4 |
+| @boris (Anthropic) | [claude.ai/u/boris](https://claude.ai/u/boris) | 4 |
 | @mikeyk (Anthropic) | [claude.ai/u/mikeyk](https://claude.ai/u/mikeyk) | 4 |
 | @nbr (User) | [claude.ai/u/nbr](https://claude.ai/u/nbr) | 4 |
+| @sean (Anthropic) | [claude.ai/u/sean](https://claude.ai/u/sean) | 4 |
+| @zachery (User) | [claude.ai/u/zachery](https://claude.ai/u/zachery) | 4 |
 | @aiai (User) | [claude.ai/u/aiai](https://claude.ai/u/aiai) | 3 |
 | @grace (Anthropic) | [claude.ai/u/grace](https://claude.ai/u/grace) | 3 |
-| @sean (Anthropic) | [claude.ai/u/sean](https://claude.ai/u/sean) | 3 |
 | @seungwoo (User) | [claude.ai/u/seungwoo](https://claude.ai/u/seungwoo) | 3 |
 | @styledelk (User) | [claude.ai/u/styledelk](https://claude.ai/u/styledelk) | 3 |
 | @tangenjm (User) | [claude.ai/u/tangenjm](https://claude.ai/u/tangenjm) | 3 |
 | @timour (User) | [claude.ai/u/timour](https://claude.ai/u/timour) | 3 |
-| @chris (Anthropic) | [claude.ai/u/chris](https://claude.ai/u/chris) | 2 |
 | @cindy (User) | [claude.ai/u/cindy](https://claude.ai/u/cindy) | 2 |
 | @database (User) | [claude.ai/u/database](https://claude.ai/u/database) | 2 |
+| @dickson (Anthropic) | [claude.ai/u/dickson](https://claude.ai/u/dickson) | 2 |
 | @fantasyfootball (User) | [claude.ai/u/fantasyfootball](https://claude.ai/u/fantasyfootball) | 2 |
 | @hareem (Anthropic) | [claude.ai/u/hareem](https://claude.ai/u/hareem) | 2 |
 | @HUB (User) | [claude.ai/u/HUB](https://claude.ai/u/HUB) | 2 |
-| @josefina (Anthropic) | [claude.ai/u/josefina](https://claude.ai/u/josefina) | 2 |
 | @lanzastudios (User) | [claude.ai/u/lanzastudios](https://claude.ai/u/lanzastudios) | 2 |
+| @nathaniel (Anthropic) | [claude.ai/u/nathaniel](https://claude.ai/u/nathaniel) | 2 |
+| @paytonbilodeau (User) | [claude.ai/u/paytonbilodeau](https://claude.ai/u/paytonbilodeau) | 2 |
 | @schiriac (User) | [claude.ai/u/schiriac](https://claude.ai/u/schiriac) | 2 |
+| @stella (User) | [claude.ai/u/stella](https://claude.ai/u/stella) | 2 |
 | @talhainfal (User) | [claude.ai/u/talhainfal](https://claude.ai/u/talhainfal) | 2 |
 | @tomsharman (User) | [claude.ai/u/tomsharman](https://claude.ai/u/tomsharman) | 2 |
 | @akif (User) | [claude.ai/u/akif](https://claude.ai/u/akif) | 1 |
@@ -600,12 +637,10 @@ Creators with a public Claude profile. Artifacts shared on X without a known pro
 | @beardfm (User) | [claude.ai/u/beardfm](https://claude.ai/u/beardfm) | 1 |
 | @becool (User) | [claude.ai/u/becool](https://claude.ai/u/becool) | 1 |
 | @bole (User) | [claude.ai/u/bole](https://claude.ai/u/bole) | 1 |
-| @boris (Anthropic) | [claude.ai/u/boris](https://claude.ai/u/boris) | 1 |
 | @carts (User) | [claude.ai/u/carts](https://claude.ai/u/carts) | 1 |
 | @church (User) | [claude.ai/u/church](https://claude.ai/u/church) | 1 |
 | @clayre (User) | [claude.ai/u/clayre](https://claude.ai/u/clayre) | 1 |
 | @damianhdez (User) | [claude.ai/u/damianhdez](https://claude.ai/u/damianhdez) | 1 |
-| @dickson (Anthropic) | [claude.ai/u/dickson](https://claude.ai/u/dickson) | 1 |
 | @dsaltaren (User) | [claude.ai/u/dsaltaren](https://claude.ai/u/dsaltaren) | 1 |
 | @elu (User) | [claude.ai/u/elu](https://claude.ai/u/elu) | 1 |
 | @englishm (User) | [claude.ai/u/englishm](https://claude.ai/u/englishm) | 1 |
@@ -621,17 +656,13 @@ Creators with a public Claude profile. Artifacts shared on X without a known pro
 | @mehulp (User) | [claude.ai/u/mehulp](https://claude.ai/u/mehulp) | 1 |
 | @mt (User) | [claude.ai/u/mt](https://claude.ai/u/mt) | 1 |
 | @mustafa (User) | [claude.ai/u/mustafa](https://claude.ai/u/mustafa) | 1 |
-| @nathaniel (Anthropic) | [claude.ai/u/nathaniel](https://claude.ai/u/nathaniel) | 1 |
-| @paytonbilodeau (User) | [claude.ai/u/paytonbilodeau](https://claude.ai/u/paytonbilodeau) | 1 |
 | @petey (User) | [claude.ai/u/petey](https://claude.ai/u/petey) | 1 |
 | @shawnwitschen (User) | [claude.ai/u/shawnwitschen](https://claude.ai/u/shawnwitschen) | 1 |
-| @stella (User) | [claude.ai/u/stella](https://claude.ai/u/stella) | 1 |
 | @thinking (User) | [claude.ai/u/thinking](https://claude.ai/u/thinking) | 1 |
 | @tibo-maker (User) | [claude.ai/u/tibo-maker](https://claude.ai/u/tibo-maker) | 1 |
 | @tut (User) | [claude.ai/u/tut](https://claude.ai/u/tut) | 1 |
 | @wang2 (User) | [claude.ai/u/wang2](https://claude.ai/u/wang2) | 1 |
 | @yichen (User) | [claude.ai/u/yichen](https://claude.ai/u/yichen) | 1 |
-| @zachery (User) | [claude.ai/u/zachery](https://claude.ai/u/zachery) | 1 |
 | @zaid (User) | [claude.ai/u/zaid](https://claude.ai/u/zaid) | 1 |
 <!-- LIST:END -->
 
